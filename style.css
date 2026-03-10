@@ -1,0 +1,179 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+
+body {
+  width: 100%;
+}
+
+.main-header {
+  width: 100%;
+  font-family: "Roboto", sans-serif;
+}
+
+.page-title {
+  width: 90%;
+  margin: 0 auto;
+  font-size: 3.8vw;
+  font-weight: 800;
+  padding: 6.3vw 0 4.4vw 8.6vw;
+}
+
+.content-wrapper {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.intro-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14.8vw;
+  margin-bottom: 7.2vw;
+}
+
+.intro-description {
+  font-family: var(--font-body);
+  width: 45vw;
+  font-size: 1.5vw;
+  padding-left: 3.6vw;
+  line-height: 1.5;
+}
+
+.description1 {
+  padding-bottom: 3vw;
+}
+
+.visual-container {
+  width: 23.8vw;
+}
+
+.hero-image {
+  width: 100%;
+  display: block;
+}
+
+.features-grid {
+  display: flex;
+  font-family: var(--font-body);
+  gap: 9.8vw;
+  padding-left: 3.6vw;
+  align-items: flex-start;
+}
+
+.feature-icon {
+  width: 15.4vw;
+}
+
+.icon-media {
+  width: 100%;
+}
+
+.feature-item {
+  width: 10.4vw;
+  padding-top: 3vw;
+}
+
+.feature-heading {
+  font-size: 1.7vw;
+  font-weight: bold;
+  padding-bottom: 1vw;
+}
+
+.feature-info {
+  font-size: 1.25vw;
+  line-height: 1.3;
+}
+
+.separator {
+  border: none;
+  margin-bottom: 2vw;
+}
+
+@media screen and (min-width: 830px) and (max-width: 1399px) {
+  .page-title {
+    padding: 6.7vw 0 4.3vw 8.6vw;
+  }
+
+  .intro-section {
+    gap: 15.3vw;
+    margin-bottom: 7.4vw;
+  }
+
+  .visual-container {
+    width: 19.66vw;
+  }
+
+  .features-grid {
+    gap: 6.6vw;
+  }
+
+  .feature-icon,
+  .icon-media {
+    display: none;
+  }
+
+  .feature-item {
+    padding-top: 0;
+  }
+
+  .feature-heading {
+    font-size: 1.8vw;
+  }
+
+  .feature-info {
+    font-size: 1.3vw;
+  }
+}
+
+@media screen and (min-width: 375px) and (max-width: 829px) {
+  .page-title {
+    font-size: 7vw;
+    padding: 14.9vw 0 8vw 11.8vw;
+  }
+
+  .intro-section {
+    flex-direction: column;
+    gap: 14.6vw;
+    margin-bottom: 12vw;
+  }
+
+  .intro-description {
+    width: 82vw;
+    font-size: 3.2vw;
+  }
+
+  .visual-container {
+    width: 45.6vw;
+  }
+
+  .features-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5vw;
+  }
+
+  .feature-icon {
+    display: none;
+  }
+
+  .feature-item {
+    width: auto;
+    padding-top: 0;
+  }
+
+  .feature-heading {
+    font-size: 3.2vw;
+  }
+
+  .feature-info {
+    font-size: 2.7vw;
+  }
+}
